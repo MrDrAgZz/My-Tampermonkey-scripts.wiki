@@ -1,31 +1,25 @@
-<html>
-<body>
-<!--StartFragment--><h3 style="font: 700 20px / 30px quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; margin: 32px 0px 16px; color: rgb(249, 250, 251); letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(21, 21, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span>Установка Tampermonkey</span></h3><p class="ds-markdown-paragraph" style="margin: 16px 0px; color: rgb(249, 250, 251); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(21, 21, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span>Выберите ваш браузер и перейдите по соответствующей ссылке для установки.</span></p><div class="ds-scroll-area _1210dd7" style="z-index: 0; position: relative; overflow-x: auto; scrollbar-width: none; color: rgb(249, 250, 251); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(21, 21, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div class="ds-scroll-area__gutters" style="pointer-events: none; z-index: 1000; display: block; opacity: 1 !important; transition: opacity 0.1s ease-out 1s; position: sticky; top: 0px; left: 0px; right: 0px; height: 0px; --container-height: 300px;"><div class="ds-scroll-area__horizontal-gutter" style="position: absolute; padding: 2px 0px; left: 0px; right: 0px; top: 288px; height: 8px;"></div><div class="ds-scroll-area__vertical-gutter" style="position: absolute; padding: 0px 2px; right: 0px; top: 8px; bottom: -292px; width: 8px;"></div></div>
-Браузер | Ссылка для установки | Важные примечания
--- | -- | --
-Google Chrome | Установить из Chrome Web Store | Стандартная установка.
-Microsoft Edge | Установить из Edge Add-ons | Встроенный магазин Edge.
-Mozilla Firefox | Установить из Firefox Browser Add-ons | Рекомендуемая версия.
-Opera | Установить из Opera Add-ons | Работает стабильно.
-Safari | Официальный сайт Tampermonkey | Установка для Safari сложнее, следуйте инструкциям на сайте.
+становка Tampermonkey
+Процесс установки немного отличается для каждого браузера, но общий принцип одинаков.
 
-</div><p class="ds-markdown-paragraph" style="margin: 16px 0px; color: rgb(249, 250, 251); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(21, 21, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="font-weight: 600;"><span>Процесс установки (на примере Chrome):</span></strong></p><ol start="1" style="margin: 16px 0px; padding-left: 18px; color: rgb(249, 250, 251); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, Cantarell, &quot;Open Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(21, 21, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li><p class="ds-markdown-paragraph" style="margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;"><span>Перейдите по ссылке для вашего браузера.</span></p></li><li style="margin-top: 6px;"><p class="ds-markdown-paragraph" style="margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;"><span>Нажмите кнопку<span> </span></span><strong style="font-weight: 600;"><span>«Добавить в [браузер]»</span></strong><span><span> </span>(например, "Добавить в Chrome").</span></p></li><li style="margin-top: 6px;"><p class="ds-markdown-paragraph" style="margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;"><span>В всплывающем окне нажмите<span> </span></span><strong style="font-weight: 600;"><span>«Добавить расширение»</span></strong><span>.</span></p></li><li style="margin-top: 6px;"><p class="ds-markdown-paragraph" style="margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px;"><span>После установки иконка Tampermonkey (стилизованный глаз-монстрик 🐵) появится на панели расширений вашего браузера.</span></p></li></ol><!--EndFragment-->
-</body>
-</html>Установка Tampermonkey
-Выберите ваш браузер и перейдите по соответствующей ссылке для установки.
+Для Google Chrome, Microsoft Edge, Opera, Brave и других браузеров на базе Chromium
+Откройте Chrome Web Store: https://chrome.google.com/webstore/category/extensions
 
-Браузер	Ссылка для установки	Важные примечания
-Google Chrome	[Установить из Chrome Web Store](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)	Стандартная установка.
-Microsoft Edge	[Установить из Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)	Встроенный магазин Edge.
-Mozilla Firefox	[Установить из Firefox Browser Add-ons](https://addons.mozilla.org/ru/firefox/addon/tampermonkey/)	Рекомендуемая версия.
-Opera	[Установить из Opera Add-ons](https://addons.opera.com/ru/extensions/details/tampermonkey-beta/)	Работает стабильно.
-Safari	[Официальный сайт Tampermonkey](https://www.tampermonkey.net/)	Установка для Safari сложнее, следуйте инструкциям на сайте.
-Процесс установки (на примере Chrome):
+В строке поиска введите Tampermonkey.
 
-Перейдите по ссылке для вашего браузера.
+Найдите расширение (обычно оно первое в результатах) и нажмите "Установить".
 
-Нажмите кнопку «Добавить в [браузер]» (например, "Добавить в Chrome").
+Подтвердите установку, нажав "Добавить расширение" в появившемся окне.
 
-В всплывающем окне нажмите «Добавить расширение».
+Важно для пользователей Edge и Opera: Вы также можете установить Tampermonkey напрямую из магазинов расширений Edge (Microsoft Edge Add-ons) или Opera (Opera addons). Процесс идентичен.
 
-После установки иконка Tampermonkey появится на панели расширений вашего браузера.
+Для Mozilla Firefox
+Откройте Firefox Browser Add-ons: https://addons.mozilla.org/
+
+Найдите Tampermonkey.
+
+Нажмите "Добавить в Firefox".
+
+Подтвердите разрешения, нажав "Добавить".
+
+Для Safari
+Установка в Safari сложнее, так как Apple требует, чтобы разработчики платили за размещение своих расширений в App Store. Лучший способ — установить Tampermonkey из Mac App Store.
