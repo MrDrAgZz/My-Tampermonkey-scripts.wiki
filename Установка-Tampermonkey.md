@@ -1,4 +1,3 @@
-становка Tampermonkey
 Процесс установки немного отличается для каждого браузера, но общий принцип одинаков.
 
 Для Google Chrome, Microsoft Edge, Opera, Brave и других браузеров на базе Chromium
